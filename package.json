@@ -8,6 +8,7 @@
     "start": "node server.js"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "curl2vro": "^3.0.1",
     "express": "^4.21.2"
   },
